@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Codes of Chanel</title>
+  <link rel="icon" type="image/svg+xml" href="assets/chanel.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@200;300;400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header id="site-header">
+    <div id="header-left">
+    </div>
+    <div id="header-center">
+      <span class="header-title">The Codes of Chanel</span>
+    </div>
+  </header>
+
+  <main>
+    <div id="canvas-wrap">
+      <!-- p5 mounts here -->
+    </div>
+    <div id="hint-text" class="canvas-hint">Click a petal to explore</div>
+
+
+    <!-- Intro overlay — fades after bloom -->
+    <div id="intro-overlay">
+      <div class="intro-content">
+        <p class="intro-eyebrow">Est. 1910</p>
+        <h1 class="intro-title">The Codes<br>of Chanel</h1>
+        <p class="intro-sub">Each petal holds a chapter of the house. Click to continue.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Detail panel -->
+  <aside id="detail-panel" aria-hidden="true">
+    <button id="close-btn" aria-label="Close panel">
+      <span>✕</span>
+    </button>
+    <div id="panel-inner">
+      <div id="panel-eyebrow"></div>
+      <h2 id="panel-title"></h2>
+      <p id="panel-year"></p>
+      <div id="panel-divider"></div>
+      <p id="panel-body"></p>
+      <img id="panel-image" src="" alt="" />
+      <blockquote id="panel-quote"></blockquote>
+    </div>
+  </aside>
+
+  <div id="backdrop"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <script src="data.js"></script>
+  <script src="sketch.js"></script>
+</body>
+
+</html>
